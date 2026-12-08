@@ -1,4 +1,4 @@
-import { Matrix3 } from "./Matrix3"
+import { Matrix3 } from "./Matrix3";
 
 export class Identity3 extends Matrix3 {
   /**
@@ -8,7 +8,7 @@ export class Identity3 extends Matrix3 {
     super(
       ...[1, 0, 0], //
       ...[0, 1, 0],
-      ...[0, 0, 1]
-    )
+      ...[0, 0, 1],
+    );
   }
 }

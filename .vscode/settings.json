@@ -1,0 +1,12 @@
+{
+  "files.exclude": {
+    ".vscode/": true,
+    ".editorconfig": true,
+    ".github/": true,
+    ".gitignore": true,
+    "docs/": true,
+    "node_modules/": true,
+    "pnpm-lock.yaml": true,
+    "README.md": true
+  }
+}

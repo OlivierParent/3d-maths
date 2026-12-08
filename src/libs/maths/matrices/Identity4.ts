@@ -1,4 +1,4 @@
-import { Matrix4 } from "./Matrix4"
+import { Matrix4 } from "./Matrix4";
 
 export class Identity4 extends Matrix4 {
   /**
@@ -9,7 +9,7 @@ export class Identity4 extends Matrix4 {
       ...[1, 0, 0, 0], //
       ...[0, 1, 0, 0],
       ...[0, 0, 1, 0],
-      ...[0, 0, 0, 1]
-    )
+      ...[0, 0, 0, 1],
+    );
   }
 }
